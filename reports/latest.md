@@ -1,6 +1,6 @@
-## NIFTY50 daily read: 2026-12-03
+## NIFTY50 daily read: 2026-12-04
 
-Close **25,648.50** (2026-12-03). Model P(up over next 5 sessions) = **0.535**: NO EDGE - coin flip, stay out or size tiny.
+Close **25,648.50** (2026-12-03). Model P(up over next 5 sessions) = **0.547**: NO EDGE - coin flip, stay out or size tiny.
 
 ![price](./NIFTY50_price.png)
 
