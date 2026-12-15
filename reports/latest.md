@@ -1,18 +1,18 @@
-## NIFTY50 daily read: 2026-12-12
+## NIFTY50 daily read: 2026-12-15
 
-Close **25,921.80** (2026-12-11). Model P(up over next 5 sessions) = **0.443**: mild bearish lean.
+Close **25,972.50** (2026-12-15). Model P(up over next 5 sessions) = **0.557**: mild bullish lean.
 
 ![price](./NIFTY50_price.png)
 
 ## How much to trust it
 
-Walk-forward out-of-sample: accuracy 0.519, balanced 0.492, AUC 0.501, always-up baseline 0.569 over 3693 predictions. **No proven edge** (AUC ~0.5): treat the probability as noise. Close is above the 200-day SMA.
+Walk-forward out-of-sample: accuracy 0.519, balanced 0.492, AUC 0.501, always-up baseline 0.570 over 3695 predictions. **No proven edge** (AUC ~0.5): treat the probability as noise. Close is above the 200-day SMA.
 
 | strategy | CAGR | max DD | Sharpe | switches |
 |---|---|---|---|---|
-| ml | -1.5% | -46.0% | -0.04 | 576 |
-| sma200 | +4.3% | -28.6% | 0.44 | 123 |
-| combo | -3.4% | -51.2% | -0.35 | 488 |
+| ml | -1.5% | -46.0% | -0.04 | 577 |
+| sma200 | +4.3% | -28.6% | 0.45 | 123 |
+| combo | -3.4% | -51.2% | -0.35 | 489 |
 | buy_and_hold | +11.6% | -38.4% | 0.78 | 1 |
 
 Costs 20.0 bps per switch; ml enters above 0.55, exits below 0.50.
@@ -23,28 +23,28 @@ Costs 20.0 bps per switch; ml enters above 0.55, exits below 0.50.
 
 ## NIFTY 50 swing scan: strongest
 
-| symbol     |   close |   score |   rsi14 |   ret_1m |   rel_3m |   from_20d_high |   atr_pct |
-|:-----------|--------:|--------:|--------:|---------:|---------:|----------------:|----------:|
-| DRREDDY    | 1417    |     4.5 |      59 |      2.3 |     14.2 |            -2.4 |       2.1 |
-| TECHM      |  947.8  |     4.4 |      60 |      5   |     12.5 |            -2.6 |       3   |
-| HCLTECH    | 1556.5  |     4.3 |      65 |     10.6 |     12.7 |            -3   |       3.1 |
-| TCS        | 2670.1  |     4.1 |      63 |      7.9 |      8.6 |            -2.7 |       3   |
-| ETERNAL    |  406.65 |     4.1 |      73 |     11.9 |     17.1 |            -0.8 |       2.6 |
-| WIPRO      |  200.03 |     3.6 |      59 |      0.5 |      6.1 |            -2.5 |       2.7 |
-| HINDUNILVR | 2220    |     3.5 |      69 |     12.6 |      4.7 |            -2.3 |       2.2 |
-| INFY       | 1228    |     3.5 |      62 |      6.4 |      5.8 |            -2.7 |       3   |
-| ICICIBANK  | 1660    |     3.3 |      63 |      4.5 |      6.6 |            -1.5 |       2.1 |
-| TITAN      | 4813.7  |     3.1 |      57 |     -3.8 |    -13.3 |            -4.3 |       2.6 |
+| symbol    |   close |   score |   rsi14 |   ret_1m |   rel_3m |   from_20d_high |   atr_pct |
+|:----------|--------:|--------:|--------:|---------:|---------:|----------------:|----------:|
+| TECHM     |   970   |     4.8 |      63 |     10   |     17.6 |            -0.9 |       2.8 |
+| ETERNAL   |   408.9 |     4.1 |      73 |     12.4 |     16.3 |            -0.9 |       2.5 |
+| SUNPHARMA |  2007   |     4.1 |      67 |      6.8 |     -2.8 |            -0.2 |       2.1 |
+| HDFCBANK  |   878.7 |     3.8 |      68 |      9.3 |     16   |            -0.9 |       2   |
+| ICICIBANK |  1672.6 |     3.6 |      64 |      5.6 |     10.2 |            -0.7 |       2   |
+| INDIGO    |  5781.5 |     3.4 |      64 |      3.5 |      6.3 |            -0.7 |       2.2 |
+| AXISBANK  |  1465   |     3.4 |      66 |     10.1 |      7   |            -1.1 |       2.3 |
+| TCS       |  2661.6 |     3.2 |      61 |     10.6 |     10.8 |            -3   |       2.8 |
+| HCLTECH   |  1534.3 |     3.1 |      61 |     11.3 |     17.6 |            -4.4 |       3.1 |
+| KOTAKBANK |   514.6 |     3.1 |      58 |      5.3 |     12.9 |            -4.2 |       2.3 |
 
 ## NIFTY 50 swing scan: weakest
 
 | symbol     |   close |   score |   rsi14 |   ret_1m |   rel_3m |
 |:-----------|--------:|--------:|--------:|---------:|---------:|
-| SHRIRAMFIN |  900    |     0.3 |      41 |     -6.7 |    -22.2 |
-| TMCV       |  416.6  |     0.3 |      45 |     -4.6 |    -19   |
-| TMPV       |  258    |     0.3 |      42 |    -12.5 |    -25.6 |
-| JIOFIN     |  212.65 |     0   |      39 |     -7.5 |    -19   |
-| TATASTEEL  |  162.16 |     0   |      39 |    -12.3 |    -22.3 |
+| TMCV       |  411.05 |     0.3 |      43 |     -5.2 |    -17   |
+| SHRIRAMFIN |  897.3  |     0.3 |      41 |     -7.5 |    -23.5 |
+| JIOFIN     |  212.44 |     0   |      39 |     -6.6 |    -18.4 |
+| RELIANCE   | 1278.8  |     0   |      39 |     -4.5 |    -10.2 |
+| TATASTEEL  |  161.15 |     0   |      38 |    -13.7 |    -24.3 |
 
 ## Disclaimer
 
