@@ -1,18 +1,18 @@
-## NIFTY50 daily read: 2026-12-15
+## NIFTY50 daily read: 2026-12-16
 
-Close **25,972.50** (2026-12-15). Model P(up over next 5 sessions) = **0.557**: mild bullish lean.
+Close **25,790.10** (2026-12-16). Model P(up over next 5 sessions) = **0.561**: mild bullish lean.
 
 ![price](./NIFTY50_price.png)
 
 ## How much to trust it
 
-Walk-forward out-of-sample: accuracy 0.519, balanced 0.492, AUC 0.501, always-up baseline 0.570 over 3695 predictions. **No proven edge** (AUC ~0.5): treat the probability as noise. Close is above the 200-day SMA.
+Walk-forward out-of-sample: accuracy 0.519, balanced 0.493, AUC 0.501, always-up baseline 0.569 over 3695 predictions. **No proven edge** (AUC ~0.5): treat the probability as noise. Close is above the 200-day SMA.
 
 | strategy | CAGR | max DD | Sharpe | switches |
 |---|---|---|---|---|
-| ml | -1.5% | -46.0% | -0.04 | 577 |
-| sma200 | +4.3% | -28.6% | 0.45 | 123 |
-| combo | -3.4% | -51.2% | -0.35 | 489 |
+| ml | -1.5% | -46.0% | -0.04 | 576 |
+| sma200 | +4.3% | -28.6% | 0.44 | 123 |
+| combo | -3.4% | -51.2% | -0.35 | 488 |
 | buy_and_hold | +11.6% | -38.4% | 0.78 | 1 |
 
 Costs 20.0 bps per switch; ml enters above 0.55, exits below 0.50.
@@ -25,26 +25,26 @@ Costs 20.0 bps per switch; ml enters above 0.55, exits below 0.50.
 
 | symbol    |   close |   score |   rsi14 |   ret_1m |   rel_3m |   from_20d_high |   atr_pct |
 |:----------|--------:|--------:|--------:|---------:|---------:|----------------:|----------:|
-| TECHM     |   970   |     4.8 |      63 |     10   |     17.6 |            -0.9 |       2.8 |
-| ETERNAL   |   408.9 |     4.1 |      73 |     12.4 |     16.3 |            -0.9 |       2.5 |
-| SUNPHARMA |  2007   |     4.1 |      67 |      6.8 |     -2.8 |            -0.2 |       2.1 |
-| HDFCBANK  |   878.7 |     3.8 |      68 |      9.3 |     16   |            -0.9 |       2   |
-| ICICIBANK |  1672.6 |     3.6 |      64 |      5.6 |     10.2 |            -0.7 |       2   |
-| INDIGO    |  5781.5 |     3.4 |      64 |      3.5 |      6.3 |            -0.7 |       2.2 |
-| AXISBANK  |  1465   |     3.4 |      66 |     10.1 |      7   |            -1.1 |       2.3 |
-| TCS       |  2661.6 |     3.2 |      61 |     10.6 |     10.8 |            -3   |       2.8 |
-| HCLTECH   |  1534.3 |     3.1 |      61 |     11.3 |     17.6 |            -4.4 |       3.1 |
-| KOTAKBANK |   514.6 |     3.1 |      58 |      5.3 |     12.9 |            -4.2 |       2.3 |
+| SUNPHARMA | 2036.7  |     4.2 |      69 |      9.1 |      0.8 |            -0.5 |       2.1 |
+| HDFCBANK  |  872.25 |     3.6 |      65 |      6.8 |     13.3 |            -1.6 |       2   |
+| INDIGO    | 5776    |     3.4 |      64 |      3.4 |      7   |            -0.8 |       2.2 |
+| TECHM     |  947.5  |     3.3 |      58 |      6.7 |     14.1 |            -3.2 |       2.9 |
+| KOTAKBANK |  519.35 |     3.3 |      60 |      5.1 |     14.1 |            -3.3 |       2.2 |
+| ICICIBANK | 1646    |     3.3 |      57 |      3.8 |      9.5 |            -2.3 |       2   |
+| ETERNAL   |  412.3  |     3.2 |      74 |     11.1 |     17.6 |            -0.4 |       2.4 |
+| AXISBANK  | 1450.5  |     3.2 |      62 |      8.1 |      6.6 |            -2.1 |       2.2 |
+| LT        | 4324    |     3.1 |      69 |      4.4 |      0.2 |            -0.6 |       1.7 |
+| M&M       | 3506.2  |     3   |      63 |      5   |      3   |            -1.8 |       2.3 |
 
 ## NIFTY 50 swing scan: weakest
 
 | symbol     |   close |   score |   rsi14 |   ret_1m |   rel_3m |
 |:-----------|--------:|--------:|--------:|---------:|---------:|
-| TMCV       |  411.05 |     0.3 |      43 |     -5.2 |    -17   |
-| SHRIRAMFIN |  897.3  |     0.3 |      41 |     -7.5 |    -23.5 |
-| JIOFIN     |  212.44 |     0   |      39 |     -6.6 |    -18.4 |
-| RELIANCE   | 1278.8  |     0   |      39 |     -4.5 |    -10.2 |
-| TATASTEEL  |  161.15 |     0   |      38 |    -13.7 |    -24.3 |
+| SHRIRAMFIN |  895.55 |     0.3 |      41 |     -8.5 |    -22.1 |
+| TATASTEEL  |  162.27 |     0.3 |      41 |    -11   |    -21.2 |
+| ADANIENT   | 2437.6  |     0   |      27 |     -8.3 |    -30.2 |
+| JIOFIN     |  212.71 |     0   |      40 |     -5.9 |    -17.3 |
+| RELIANCE   | 1257.4  |     0   |      34 |     -6.5 |     -9.9 |
 
 ## Disclaimer
 
