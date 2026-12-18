@@ -1,12 +1,12 @@
-## NIFTY50 daily read: 2026-12-17
+## NIFTY50 daily read: 2026-12-18
 
-Close **25,660.25** (2026-12-17). Model P(up over next 5 sessions) = **0.533**: NO EDGE - coin flip, stay out or size tiny.
+Close **25,728.55** (2026-12-18). Model P(up over next 5 sessions) = **0.528**: NO EDGE - coin flip, stay out or size tiny.
 
 ![price](./NIFTY50_price.png)
 
 ## How much to trust it
 
-Walk-forward out-of-sample: accuracy 0.520, balanced 0.493, AUC 0.502, always-up baseline 0.569 over 3697 predictions. **No proven edge** (AUC ~0.5): treat the probability as noise. Close is above the 200-day SMA.
+Walk-forward out-of-sample: accuracy 0.520, balanced 0.493, AUC 0.502, always-up baseline 0.569 over 3698 predictions. **No proven edge** (AUC ~0.5): treat the probability as noise. Close is above the 200-day SMA.
 
 | strategy | CAGR | max DD | Sharpe | switches |
 |---|---|---|---|---|
@@ -25,26 +25,26 @@ Costs 20.0 bps per switch; ml enters above 0.55, exits below 0.50.
 
 | symbol    |   close |   score |   rsi14 |   ret_1m |   rel_3m |   from_20d_high |   atr_pct |
 |:----------|--------:|--------:|--------:|---------:|---------:|----------------:|----------:|
-| INDIGO    | 5710    |     4.3 |      58 |      1.8 |      8.6 |            -1.9 |       2.3 |
-| LT        | 4290    |     4   |      67 |      3.2 |      0.4 |            -1.6 |       1.7 |
-| HDFCBANK  |  877.5  |     3.6 |      67 |      7.7 |     11.5 |            -1   |       2   |
-| ICICIBANK | 1659.5  |     3.5 |      59 |      3.8 |     11.9 |            -1.5 |       2   |
-| SUNPHARMA | 2075    |     3.5 |      72 |     11   |      2.1 |            -1   |       2.1 |
-| KOTAKBANK |  518.9  |     3.3 |      60 |      4.4 |     15.6 |            -3.4 |       2.2 |
-| ETERNAL   |  412.35 |     3.2 |      73 |      9.9 |     19.8 |            -0.4 |       2.5 |
-| CIPLA     | 1520.5  |     3.1 |      69 |      9.5 |      1.6 |            -1   |       1.9 |
-| M&M       | 3492.4  |     3   |      61 |      2.7 |      4.3 |            -2.2 |       2.4 |
-| DRREDDY   | 1395.1  |     3   |      54 |      0.5 |     10.8 |            -3.9 |       2.2 |
+| LT        | 4324.8  |     4.2 |      70 |      4   |      2.8 |            -0.8 |       1.7 |
+| INDIGO    | 5582    |     3.8 |      51 |      1.5 |      7.1 |            -4.1 |       2.5 |
+| M&M       | 3462    |     3.7 |      58 |      3.1 |      2   |            -3   |       2.3 |
+| HDFCBANK  |  876.45 |     3.6 |      66 |      8.5 |     10.7 |            -1.1 |       2   |
+| TECHM     |  960.8  |     3.6 |      60 |      9.8 |     13.5 |            -1.8 |       2.9 |
+| SUNPHARMA | 2170.8  |     3.5 |      78 |     16   |      6.3 |            -0.2 |       2.2 |
+| CIPLA     | 1589.5  |     3.5 |      78 |     12.2 |      6.2 |            -0.3 |       2.1 |
+| TRENT     | 3195.9  |     3.5 |      49 |      0.2 |      4.6 |            -7.8 |       2.8 |
+| KOTAKBANK |  520.85 |     3.4 |      61 |      5.3 |     14.7 |            -3   |       2.2 |
+| SBIN      | 1112    |     3.3 |      53 |     -2   |      1.3 |            -5.9 |       2.3 |
 
 ## NIFTY 50 swing scan: weakest
 
-| symbol     |   close |   score |   rsi14 |   ret_1m |   rel_3m |
-|:-----------|--------:|--------:|--------:|---------:|---------:|
-| JIOFIN     |   211.2 |       0 |      38 |     -7.8 |    -17.4 |
-| INFY       |  1095.2 |       0 |      39 |     -3.1 |     -7   |
-| RELIANCE   |  1244   |       0 |      33 |     -9   |    -10.3 |
-| SHRIRAMFIN |   871.6 |       0 |      35 |    -11.3 |    -21.3 |
-| TMPV       |   254   |       0 |      40 |     -2   |    -27.3 |
+| symbol    |   close |   score |   rsi14 |   ret_1m |   rel_3m |
+|:----------|--------:|--------:|--------:|---------:|---------:|
+| TMPV      |  257.1  |     0.3 |      43 |      1.8 |    -25.4 |
+| TATASTEEL |  163.04 |     0.3 |      43 |     -8.9 |    -21.7 |
+| ADANIENT  | 2385.8  |     0   |      23 |    -11.1 |    -29.1 |
+| JIOFIN    |  210.12 |     0   |      37 |     -6.4 |    -17.4 |
+| RELIANCE  | 1246    |     0   |      33 |     -8.6 |    -10.3 |
 
 ## Disclaimer
 
