@@ -1,4 +1,4 @@
-## NIFTY50 daily read: 2026-12-18
+## NIFTY50 daily read: 2026-12-21
 
 Close **25,728.55** (2026-12-18). Model P(up over next 5 sessions) = **0.528**: NO EDGE - coin flip, stay out or size tiny.
 
@@ -27,7 +27,6 @@ Costs 20.0 bps per switch; ml enters above 0.55, exits below 0.50.
 |:----------|--------:|--------:|--------:|---------:|---------:|----------------:|----------:|
 | LT        | 4324.8  |     4.2 |      70 |      4   |      2.8 |            -0.8 |       1.7 |
 | INDIGO    | 5582    |     3.8 |      51 |      1.5 |      7.1 |            -4.1 |       2.5 |
-| M&M       | 3462    |     3.7 |      58 |      3.1 |      2   |            -3   |       2.3 |
 | HDFCBANK  |  876.45 |     3.6 |      66 |      8.5 |     10.7 |            -1.1 |       2   |
 | TECHM     |  960.8  |     3.6 |      60 |      9.8 |     13.5 |            -1.8 |       2.9 |
 | SUNPHARMA | 2170.8  |     3.5 |      78 |     16   |      6.3 |            -0.2 |       2.2 |
@@ -35,6 +34,7 @@ Costs 20.0 bps per switch; ml enters above 0.55, exits below 0.50.
 | TRENT     | 3195.9  |     3.5 |      49 |      0.2 |      4.6 |            -7.8 |       2.8 |
 | KOTAKBANK |  520.85 |     3.4 |      61 |      5.3 |     14.7 |            -3   |       2.2 |
 | SBIN      | 1112    |     3.3 |      53 |     -2   |      1.3 |            -5.9 |       2.3 |
+| ICICIBANK | 1636.3  |     3.2 |      54 |      2.2 |      9.6 |            -2.9 |       2   |
 
 ## NIFTY 50 swing scan: weakest
 
