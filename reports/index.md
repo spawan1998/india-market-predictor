@@ -2,6 +2,7 @@
 
 [Latest report](./latest.md) is regenerated every weekday after the NSE close.
 
+- [2026-12-24 NIFTY50](./2026-12-24_NIFTY50.md)
 - [2026-12-23 NIFTY50](./2026-12-23_NIFTY50.md)
 - [2026-12-22 NIFTY50](./2026-12-22_NIFTY50.md)
 - [2026-12-21 NIFTY50](./2026-12-21_NIFTY50.md)
