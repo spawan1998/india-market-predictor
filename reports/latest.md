@@ -1,6 +1,6 @@
-## NIFTY50 daily read: 2026-12-29
+## NIFTY50 daily read: 2026-12-30
 
-Close **25,274.85** (2026-12-29). Model P(up over next 5 sessions) = **0.554**: mild bullish lean.
+Close **25,274.85** (2026-12-29). Model P(up over next 5 sessions) = **0.567**: mild bullish lean.
 
 ![price](./NIFTY50_price.png)
 
