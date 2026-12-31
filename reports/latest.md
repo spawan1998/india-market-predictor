@@ -1,12 +1,12 @@
-## NIFTY50 daily read: 2026-12-30
+## NIFTY50 daily read: 2026-12-31
 
-Close **25,274.85** (2026-12-29). Model P(up over next 5 sessions) = **0.567**: mild bullish lean.
+Close **25,309.90** (2026-12-31). Model P(up over next 5 sessions) = **0.696**: BULLISH lean (strong for this model).
 
 ![price](./NIFTY50_price.png)
 
 ## How much to trust it
 
-Walk-forward out-of-sample: accuracy 0.519, balanced 0.493, AUC 0.502, always-up baseline 0.568 over 3704 predictions. **No proven edge** (AUC ~0.5): treat the probability as noise. Close is above the 200-day SMA.
+Walk-forward out-of-sample: accuracy 0.519, balanced 0.493, AUC 0.502, always-up baseline 0.568 over 3706 predictions. **No proven edge** (AUC ~0.5): treat the probability as noise. Close is above the 200-day SMA.
 
 | strategy | CAGR | max DD | Sharpe | switches |
 |---|---|---|---|---|
@@ -25,26 +25,26 @@ Costs 20.0 bps per switch; ml enters above 0.55, exits below 0.50.
 
 | symbol     |   close |   score |   rsi14 |   ret_1m |   rel_3m |   from_20d_high |   atr_pct |
 |:-----------|--------:|--------:|--------:|---------:|---------:|----------------:|----------:|
-| ETERNAL    |  412.35 |     3.8 |      65 |     13.6 |     13.3 |            -0.4 |       2.3 |
-| ITC        |  298.05 |     3.5 |      50 |     -2.2 |      1.6 |            -4   |       2   |
-| ICICIBANK  | 1642.1  |     3.4 |      55 |      3.1 |     13.5 |            -2.4 |       1.8 |
-| DRREDDY    | 1358    |     3.4 |      48 |     -1.7 |      3.5 |            -6.5 |       2.5 |
-| GRASIM     | 3109.4  |     3.3 |      50 |     -0.5 |    -11.4 |            -3.7 |       2.2 |
-| KOTAKBANK  |  516    |     3.2 |      56 |      3.2 |     17.8 |            -3.9 |       2   |
-| EICHERMOT  | 8400    |     3.2 |      62 |      5   |      4.9 |            -1.5 |       1.9 |
-| M&M        | 3457.2  |     3.1 |      55 |      0.2 |      6.3 |            -2.4 |       2.1 |
-| BAJFINANCE | 1090.3  |     2.9 |      53 |      1   |      1.4 |            -2   |       2.5 |
-| TRENT      | 3264    |     2.8 |      55 |     -0.3 |     11.3 |            -5.8 |       2.5 |
+| ETERNAL    |   417   |     4   |      68 |     11.6 |     14.9 |             0   |       2.2 |
+| BAJAJ-AUTO | 10840   |     3.9 |      62 |      5.9 |    -12.8 |            -0.7 |       2.2 |
+| ITC        |   296.3 |     3.6 |      48 |     -3.9 |      0.6 |            -3.4 |       2   |
+| TRENT      |  3378   |     3.5 |      65 |      1.6 |     17.5 |            -2.5 |       2.5 |
+| EICHERMOT  |  8485.5 |     3.5 |      64 |      5.1 |      6.5 |            -0.5 |       2   |
+| KOTAKBANK  |   521.7 |     3.4 |      58 |      0.4 |     18.8 |            -2.9 |       2.2 |
+| GRASIM     |  3120.2 |     3.3 |      51 |     -1.1 |    -12.1 |            -3.4 |       2.3 |
+| ICICIBANK  |  1623.8 |     3.2 |      51 |     -1.3 |     13.6 |            -3.5 |       1.9 |
+| M&M        |  3480.3 |     3.2 |      56 |      1.7 |      5.1 |            -1.7 |       2.3 |
+| BAJFINANCE |  1104.1 |     3.1 |      56 |      1.7 |      1   |            -1   |       2.6 |
 
 ## NIFTY 50 swing scan: weakest
 
 | symbol     |   close |   score |   rsi14 |   ret_1m |   rel_3m |
 |:-----------|--------:|--------:|--------:|---------:|---------:|
-| SBILIFE    | 1724.5  |       0 |      36 |     -7.1 |    -11.3 |
-| SHRIRAMFIN |  852.6  |       0 |      34 |     -7.7 |    -22.8 |
-| TATASTEEL  |  157.95 |       0 |      35 |     -3.7 |    -25.6 |
-| TMPV       |  247.3  |       0 |      37 |     -4.1 |    -25.8 |
-| TMCV       |  392.65 |       0 |      37 |     -7.6 |    -19.8 |
+| SBILIFE    |  1725   |       0 |      37 |     -8.5 |    -11.3 |
+| SHRIRAMFIN |   841.8 |       0 |      36 |     -8.6 |    -24.2 |
+| TATASTEEL  |   156.8 |       0 |      36 |     -3.8 |    -26.9 |
+| TMPV       |   246.4 |       0 |      37 |     -8.7 |    -23.7 |
+| TMCV       |   388.5 |       0 |      38 |     -9.5 |    -21.4 |
 
 ## Disclaimer
 
