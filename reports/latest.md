@@ -1,4 +1,4 @@
-## NIFTY50 daily read: 2026-12-31
+## NIFTY50 daily read: 2027-01-01
 
 Close **25,309.90** (2026-12-31). Model P(up over next 5 sessions) = **0.696**: BULLISH lean (strong for this model).
 
